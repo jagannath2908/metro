@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+requests
+matplotlib
+pydantic
+python-multipart

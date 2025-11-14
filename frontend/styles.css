@@ -1,0 +1,153 @@
+/* Global reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #eef2f7;
+    color: #333;
+    padding-bottom: 50px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 25px 10px;
+    background: linear-gradient(135deg, #14a44d, #0d6efd);
+    color: white;
+    border-bottom-left-radius: 18px;
+    border-bottom-right-radius: 18px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+}
+
+header p {
+    opacity: 0.9;
+}
+
+/* Container */
+.container {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 0 15px;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+}
+
+.card h2 {
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: 600;
+    margin: 10px 0 4px;
+    display: block;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #bbb;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #0d6efd;
+    color: white;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #0a53be;
+}
+
+/* Results */
+.results.hidden {
+    display: none;
+}
+
+.stats-card {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.07);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.ridership-number {
+    font-size: 2.3rem;
+    font-weight: bold;
+    color: #14a44d;
+    margin: 10px 0;
+}
+
+.timestamp {
+    color: #666;
+    font-size: 0.9rem;
+    margin-top: 8px;
+}
+
+/* Location boxes */
+.location-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.loc-box {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.07);
+}
+
+.loc-box h4 {
+    margin-bottom: 8px;
+}
+
+/* Graph box */
+.graph-box {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+.graph-box img {
+    width: 100%;
+    margin-top: 12px;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    color: #555;
+    font-size: 0.9rem;
+}

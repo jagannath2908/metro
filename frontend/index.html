@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Namma Metro Ridership</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>🚇 Namma Metro Ridership Explorer</h1>
+        <p>Check ridership, locations, and trends between any station pair.</p>
+    </header>
+
+    <main class="container">
+
+        <div class="card">
+            <h2>Select Stations</h2>
+
+            <label>From Station</label>
+            <select id="fromStation"></select>
+
+            <label>To Station</label>
+            <select id="toStation"></select>
+
+            <button id="searchBtn">Show Ridership</button>
+        </div>
+
+        <div id="output" class="results hidden">
+
+            <div class="stats-card">
+                <h3>Ridership Between Stations</h3>
+                <div class="ridership-number" id="ridershipValue">...</div>
+                <div class="timestamp" id="timestamp"></div>
+            </div>
+
+            <div class="location-grid">
+                <div class="loc-box">
+                    <h4>From Location</h4>
+                    <p id="fromLoc"></p>
+                </div>
+                <div class="loc-box">
+                    <h4>To Location</h4>
+                    <p id="toLoc"></p>
+                </div>
+            </div>
+
+            <div class="graph-box">
+                <h3>Ridership Trend</h3>
+                <img id="ridershipGraph" alt="Graph" />
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        Built for ⚡ Bangalore Namma Metro
+    </footer>
+
+<script src="app.js"></script>
+</body>
+</html>
